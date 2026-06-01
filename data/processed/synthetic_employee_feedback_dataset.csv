@@ -1,0 +1,301 @@
+EmployeeID,Age,Department,JobRole,MonthlyIncome,OverTime,JobSatisfaction,WorkLifeBalance,BusinessTravel,Attrition,Feedback
+1,23,Human Resources,Human Resources,12012,Yes,2,2,Travel_Frequently,Yes,I am unhappy with the salary compared to my responsibilities.
+2,24,Human Resources,Manager,3976,Yes,2,2,Travel_Frequently,Yes,My manager is not supportive when issues arise.
+3,36,Human Resources,Manager,17719,No,1,2,Travel_Frequently,Yes,There are limited growth opportunities in my current role.
+4,43,Sales,Sales Executive,6349,Yes,4,1,Travel_Rarely,No,My daily tasks are manageable and routine.
+5,56,Human Resources,Manager,7090,No,1,3,Travel_Frequently,No,The team environment is average overall.
+6,24,Human Resources,Human Resources,10467,No,1,2,Non-Travel,No,I have a healthy work life balance.
+7,44,Sales,Sales Representative,9865,No,1,2,Travel_Frequently,Yes,I do not feel recognized for my efforts.
+8,42,Research & Development,Laboratory Technician,4832,Yes,1,3,Travel_Rarely,Yes,My manager is not supportive when issues arise.
+9,35,Human Resources,Manager,19358,No,4,2,Travel_Rarely,No,I see good career growth opportunities here.
+10,47,Human Resources,Manager,14861,Yes,2,4,Non-Travel,No,I am learning steadily in my current position.
+11,49,Human Resources,Human Resources,5081,No,4,4,Travel_Frequently,No,I enjoy working with my team and feel supported.
+12,56,Human Resources,Human Resources,11743,No,1,3,Travel_Rarely,No,I enjoy working with my team and feel supported.
+13,54,Human Resources,Manager,8854,Yes,3,2,Non-Travel,No,I enjoy working with my team and feel supported.
+14,53,Human Resources,Manager,3638,Yes,3,3,Non-Travel,Yes,I am unhappy with the salary compared to my responsibilities.
+15,53,Sales,Manager,5267,Yes,2,4,Travel_Frequently,Yes,I do not feel recognized for my efforts.
+16,34,Sales,Manager,13214,No,3,4,Travel_Frequently,No,My manager provides helpful guidance and feedback.
+17,43,Sales,Sales Executive,3689,Yes,2,1,Non-Travel,Yes,I am unhappy with the salary compared to my responsibilities.
+18,26,Sales,Sales Representative,19847,Yes,3,4,Non-Travel,No,The culture here is collaborative and respectful.
+19,48,Sales,Sales Representative,9239,Yes,1,4,Travel_Rarely,No,I enjoy working with my team and feel supported.
+20,25,Human Resources,Human Resources,16193,No,1,2,Non-Travel,Yes,The team communication has been poor recently.
+21,33,Sales,Sales Representative,12127,No,2,1,Travel_Rarely,No,The job is stable and expectations are clear.
+22,56,Sales,Manager,3483,Yes,2,2,Travel_Rarely,Yes,My manager is not supportive when issues arise.
+23,32,Research & Development,Research Scientist,15418,Yes,4,3,Travel_Rarely,No,The culture here is collaborative and respectful.
+24,40,Sales,Sales Executive,10133,Yes,1,3,Non-Travel,Yes,The team communication has been poor recently.
+25,25,Human Resources,Human Resources,19640,Yes,2,1,Travel_Frequently,Yes,My manager is not supportive when issues arise.
+26,58,Research & Development,Research Scientist,11067,Yes,1,4,Travel_Frequently,Yes,Frequent travel is becoming exhausting.
+27,42,Research & Development,Laboratory Technician,10821,No,4,2,Travel_Frequently,No,The work environment is positive and motivating.
+28,58,Sales,Sales Representative,6276,Yes,2,3,Non-Travel,No,The team environment is average overall.
+29,32,Research & Development,Manufacturing Director,17358,No,1,3,Travel_Frequently,Yes,Too much overtime is affecting my work life balance.
+30,28,Research & Development,Research Scientist,8093,No,3,2,Travel_Frequently,Yes,There are limited growth opportunities in my current role.
+31,38,Human Resources,Manager,4664,Yes,4,3,Non-Travel,Yes,Too much overtime is affecting my work life balance.
+32,32,Human Resources,Manager,17478,No,1,1,Non-Travel,No,I am learning steadily in my current position.
+33,45,Human Resources,Human Resources,7852,No,2,1,Travel_Rarely,No,My daily tasks are manageable and routine.
+34,37,Research & Development,Laboratory Technician,6368,No,4,2,Non-Travel,No,I am learning steadily in my current position.
+35,33,Research & Development,Research Scientist,13885,No,2,3,Non-Travel,No,The job is stable and expectations are clear.
+36,52,Research & Development,Research Scientist,10288,Yes,4,3,Travel_Rarely,No,The team environment is average overall.
+37,34,Sales,Sales Executive,16056,No,3,1,Travel_Rarely,No,I feel recognized for the work I do.
+38,23,Human Resources,Manager,6779,No,2,3,Non-Travel,No,I feel recognized for the work I do.
+39,49,Research & Development,Manufacturing Director,19758,Yes,4,2,Travel_Rarely,Yes,I do not feel recognized for my efforts.
+40,56,Sales,Manager,9456,No,4,1,Travel_Frequently,No,The job is stable and expectations are clear.
+41,54,Human Resources,Manager,13134,No,3,4,Travel_Frequently,No,I am satisfied with my compensation and benefits.
+42,46,Sales,Sales Representative,8702,No,4,1,Travel_Rarely,No,I feel recognized for the work I do.
+43,51,Human Resources,Manager,17476,No,2,4,Travel_Frequently,Yes,I am unhappy with the salary compared to my responsibilities.
+44,27,Research & Development,Manufacturing Director,10696,No,2,2,Non-Travel,Yes,My manager is not supportive when issues arise.
+45,51,Research & Development,Research Scientist,16580,Yes,4,4,Travel_Rarely,No,I enjoy working with my team and feel supported.
+46,36,Sales,Sales Representative,8763,No,1,2,Non-Travel,No,Compensation is acceptable for the role.
+47,57,Research & Development,Healthcare Representative,17611,Yes,4,4,Travel_Rarely,No,My workload is normal most weeks.
+48,37,Human Resources,Manager,11998,No,1,3,Non-Travel,No,I have a healthy work life balance.
+49,30,Human Resources,Human Resources,7942,Yes,4,2,Travel_Frequently,Yes,I do not feel recognized for my efforts.
+50,56,Research & Development,Manufacturing Director,18267,No,1,2,Travel_Rarely,No,My daily tasks are manageable and routine.
+51,52,Human Resources,Manager,3193,No,3,4,Travel_Rarely,No,My manager provides helpful guidance and feedback.
+52,39,Research & Development,Laboratory Technician,17281,No,1,4,Travel_Rarely,No,I have no major concerns at the moment.
+53,51,Human Resources,Human Resources,7182,Yes,4,1,Non-Travel,No,The culture here is collaborative and respectful.
+54,38,Sales,Sales Executive,15422,No,2,4,Travel_Rarely,No,I feel recognized for the work I do.
+55,38,Research & Development,Healthcare Representative,5683,No,1,1,Travel_Rarely,Yes,I am unhappy with the salary compared to my responsibilities.
+56,23,Human Resources,Human Resources,11102,Yes,1,2,Non-Travel,Yes,I am unhappy with the salary compared to my responsibilities.
+57,51,Human Resources,Human Resources,11396,No,2,1,Non-Travel,No,I enjoy working with my team and feel supported.
+58,47,Research & Development,Healthcare Representative,9498,Yes,2,1,Travel_Frequently,No,The job is stable and expectations are clear.
+59,44,Human Resources,Human Resources,17037,No,1,3,Non-Travel,No,Travel requirements are manageable.
+60,45,Sales,Sales Representative,18064,Yes,4,2,Travel_Frequently,Yes,There are limited growth opportunities in my current role.
+61,51,Human Resources,Manager,17272,No,3,2,Non-Travel,No,The culture here is collaborative and respectful.
+62,58,Sales,Sales Representative,15418,No,1,4,Travel_Rarely,No,My manager provides helpful guidance and feedback.
+63,43,Research & Development,Manufacturing Director,12163,No,1,2,Non-Travel,Yes,I do not feel recognized for my efforts.
+64,52,Research & Development,Laboratory Technician,19083,No,1,1,Travel_Rarely,Yes,My manager is not supportive when issues arise.
+65,52,Research & Development,Manufacturing Director,14264,No,3,3,Travel_Frequently,No,I see good career growth opportunities here.
+66,29,Research & Development,Laboratory Technician,9310,No,1,2,Non-Travel,Yes,The team communication has been poor recently.
+67,28,Research & Development,Manufacturing Director,9360,No,2,3,Non-Travel,No,I am satisfied with my compensation and benefits.
+68,25,Research & Development,Research Scientist,12572,Yes,4,1,Non-Travel,No,The culture here is collaborative and respectful.
+69,25,Research & Development,Laboratory Technician,11273,No,1,1,Travel_Rarely,No,I enjoy working with my team and feel supported.
+70,58,Sales,Sales Executive,12956,Yes,2,1,Travel_Frequently,No,The team environment is average overall.
+71,50,Human Resources,Manager,17507,No,4,3,Travel_Frequently,No,The job is stable and expectations are clear.
+72,35,Sales,Manager,11671,Yes,2,2,Non-Travel,Yes,Too much overtime is affecting my work life balance.
+73,50,Sales,Sales Representative,18398,No,1,2,Travel_Rarely,No,Travel requirements are manageable.
+74,36,Sales,Manager,11668,Yes,4,1,Travel_Frequently,Yes,Too much overtime is affecting my work life balance.
+75,26,Research & Development,Laboratory Technician,4954,Yes,3,3,Travel_Rarely,Yes,There are limited growth opportunities in my current role.
+76,39,Human Resources,Manager,19399,No,4,1,Travel_Frequently,Yes,I do not feel recognized for my efforts.
+77,38,Human Resources,Manager,3847,Yes,2,1,Travel_Frequently,No,I am learning steadily in my current position.
+78,39,Research & Development,Healthcare Representative,8947,No,4,1,Travel_Rarely,No,I have a healthy work life balance.
+79,32,Research & Development,Research Scientist,13807,No,4,3,Travel_Frequently,No,My daily tasks are manageable and routine.
+80,42,Research & Development,Research Scientist,11270,No,1,4,Travel_Frequently,No,The culture here is collaborative and respectful.
+81,34,Research & Development,Research Scientist,19988,No,4,4,Non-Travel,No,I am satisfied with my compensation and benefits.
+82,53,Research & Development,Healthcare Representative,6978,Yes,2,2,Travel_Rarely,Yes,I do not feel recognized for my efforts.
+83,29,Sales,Sales Executive,18120,Yes,2,4,Travel_Frequently,Yes,There are limited growth opportunities in my current role.
+84,52,Research & Development,Healthcare Representative,10986,No,2,4,Non-Travel,No,I am learning steadily in my current position.
+85,48,Sales,Sales Representative,14137,No,1,3,Travel_Frequently,Yes,The team communication has been poor recently.
+86,56,Sales,Sales Representative,18870,No,3,4,Travel_Rarely,No,The team environment is average overall.
+87,58,Human Resources,Human Resources,15549,Yes,4,1,Travel_Rarely,No,I have no major concerns at the moment.
+88,53,Research & Development,Laboratory Technician,4213,Yes,3,1,Travel_Rarely,Yes,The team communication has been poor recently.
+89,31,Sales,Manager,16434,Yes,1,4,Travel_Rarely,Yes,I do not feel recognized for my efforts.
+90,43,Human Resources,Human Resources,15452,No,4,1,Travel_Frequently,Yes,There are limited growth opportunities in my current role.
+91,27,Sales,Manager,17220,Yes,1,4,Non-Travel,No,My daily tasks are manageable and routine.
+92,40,Research & Development,Research Scientist,14746,No,4,2,Non-Travel,No,I am satisfied with my compensation and benefits.
+93,27,Sales,Sales Executive,15535,Yes,4,2,Non-Travel,No,I see good career growth opportunities here.
+94,51,Human Resources,Human Resources,12425,Yes,1,4,Travel_Rarely,No,I feel recognized for the work I do.
+95,51,Human Resources,Manager,12899,Yes,4,4,Non-Travel,No,I have a healthy work life balance.
+96,40,Human Resources,Manager,3718,No,3,1,Travel_Frequently,No,My daily tasks are manageable and routine.
+97,40,Human Resources,Manager,10540,No,2,2,Travel_Frequently,Yes,Too much overtime is affecting my work life balance.
+98,24,Human Resources,Human Resources,13123,No,1,3,Travel_Frequently,Yes,There are limited growth opportunities in my current role.
+99,33,Research & Development,Healthcare Representative,9579,Yes,3,3,Non-Travel,No,The culture here is collaborative and respectful.
+100,29,Research & Development,Manufacturing Director,18346,Yes,2,2,Travel_Frequently,No,Compensation is acceptable for the role.
+101,22,Sales,Sales Representative,11665,Yes,4,3,Travel_Frequently,No,I feel recognized for the work I do.
+102,28,Human Resources,Manager,10661,No,1,3,Travel_Frequently,Yes,I am unhappy with the salary compared to my responsibilities.
+103,41,Human Resources,Manager,16379,Yes,2,1,Non-Travel,Yes,The team communication has been poor recently.
+104,37,Sales,Sales Executive,7445,No,4,3,Travel_Frequently,No,I have no major concerns at the moment.
+105,48,Human Resources,Human Resources,6244,No,4,3,Non-Travel,No,The team environment is average overall.
+106,37,Research & Development,Healthcare Representative,14884,Yes,3,3,Non-Travel,No,My manager provides helpful guidance and feedback.
+107,27,Sales,Sales Representative,9950,Yes,1,3,Non-Travel,No,The team environment is average overall.
+108,35,Sales,Manager,10076,Yes,3,2,Travel_Frequently,Yes,Too much overtime is affecting my work life balance.
+109,38,Sales,Manager,8717,Yes,1,2,Non-Travel,Yes,My manager is not supportive when issues arise.
+110,23,Human Resources,Manager,8709,No,1,2,Travel_Frequently,Yes,I am unhappy with the salary compared to my responsibilities.
+111,52,Human Resources,Human Resources,17689,No,1,4,Travel_Frequently,Yes,Workload has been too high lately and I feel stressed.
+112,51,Human Resources,Manager,4020,Yes,4,4,Travel_Rarely,No,The culture here is collaborative and respectful.
+113,42,Sales,Sales Executive,7860,Yes,2,3,Travel_Frequently,Yes,Frequent travel is becoming exhausting.
+114,51,Research & Development,Manufacturing Director,19565,No,1,1,Travel_Frequently,Yes,My manager is not supportive when issues arise.
+115,36,Research & Development,Healthcare Representative,16559,No,4,4,Travel_Rarely,No,Compensation is acceptable for the role.
+116,38,Research & Development,Manufacturing Director,15265,Yes,4,1,Non-Travel,No,The work environment is positive and motivating.
+117,30,Human Resources,Manager,4965,No,1,4,Travel_Rarely,No,I have no major concerns at the moment.
+118,40,Human Resources,Human Resources,13238,No,1,2,Non-Travel,No,The work environment is positive and motivating.
+119,29,Research & Development,Manufacturing Director,12128,Yes,4,1,Travel_Frequently,No,I am satisfied with my compensation and benefits.
+120,43,Research & Development,Manufacturing Director,14502,Yes,2,2,Travel_Frequently,Yes,I am unhappy with the salary compared to my responsibilities.
+121,23,Sales,Manager,6006,Yes,4,4,Travel_Rarely,No,I have a healthy work life balance.
+122,58,Research & Development,Manufacturing Director,5783,Yes,2,2,Travel_Frequently,Yes,I am unhappy with the salary compared to my responsibilities.
+123,49,Research & Development,Healthcare Representative,18914,No,4,3,Non-Travel,No,The job is stable and expectations are clear.
+124,29,Research & Development,Healthcare Representative,12281,No,3,1,Non-Travel,No,I enjoy working with my team and feel supported.
+125,41,Sales,Sales Executive,9921,Yes,3,3,Travel_Rarely,No,The culture here is collaborative and respectful.
+126,33,Human Resources,Manager,7233,No,2,3,Non-Travel,No,I enjoy working with my team and feel supported.
+127,51,Research & Development,Research Scientist,5551,No,4,4,Travel_Frequently,No,My workload is normal most weeks.
+128,23,Sales,Sales Representative,13642,Yes,4,3,Non-Travel,No,The work environment is positive and motivating.
+129,47,Sales,Sales Representative,5577,No,3,3,Non-Travel,No,I am satisfied with my compensation and benefits.
+130,29,Sales,Manager,19710,Yes,3,3,Travel_Frequently,No,I am learning steadily in my current position.
+131,31,Sales,Sales Executive,11387,Yes,2,2,Travel_Frequently,Yes,The team communication has been poor recently.
+132,58,Research & Development,Healthcare Representative,13590,No,2,4,Non-Travel,No,I see good career growth opportunities here.
+133,44,Research & Development,Research Scientist,19624,Yes,3,4,Travel_Rarely,No,I have a healthy work life balance.
+134,27,Research & Development,Research Scientist,19615,No,4,1,Travel_Rarely,No,The team environment is average overall.
+135,54,Research & Development,Healthcare Representative,7943,Yes,4,1,Travel_Rarely,No,I am satisfied with my compensation and benefits.
+136,50,Sales,Sales Executive,17398,Yes,3,3,Travel_Rarely,No,I have a healthy work life balance.
+137,43,Human Resources,Human Resources,5159,No,1,4,Travel_Rarely,No,I am satisfied with my compensation and benefits.
+138,31,Research & Development,Research Scientist,14462,No,4,2,Travel_Frequently,No,I feel recognized for the work I do.
+139,30,Human Resources,Manager,6062,No,3,1,Travel_Rarely,No,My manager provides helpful guidance and feedback.
+140,34,Research & Development,Healthcare Representative,10423,Yes,2,1,Travel_Rarely,Yes,Workload has been too high lately and I feel stressed.
+141,30,Human Resources,Manager,15344,Yes,2,2,Travel_Frequently,No,The culture here is collaborative and respectful.
+142,45,Sales,Sales Representative,10783,No,3,4,Non-Travel,No,I see good career growth opportunities here.
+143,45,Research & Development,Laboratory Technician,17437,No,3,4,Travel_Frequently,No,I am satisfied with my compensation and benefits.
+144,30,Sales,Manager,11192,Yes,4,3,Travel_Frequently,No,The job is stable and expectations are clear.
+145,32,Research & Development,Research Scientist,11938,No,2,4,Non-Travel,No,The team environment is average overall.
+146,23,Research & Development,Manufacturing Director,16595,Yes,4,3,Non-Travel,No,The work environment is positive and motivating.
+147,23,Research & Development,Laboratory Technician,13442,Yes,3,2,Non-Travel,Yes,The team communication has been poor recently.
+148,52,Human Resources,Human Resources,17699,Yes,1,1,Travel_Rarely,Yes,Too much overtime is affecting my work life balance.
+149,29,Human Resources,Manager,12440,Yes,3,1,Non-Travel,Yes,The team communication has been poor recently.
+150,53,Sales,Sales Executive,3538,Yes,2,3,Travel_Rarely,Yes,Frequent travel is becoming exhausting.
+151,48,Sales,Manager,9137,Yes,3,1,Travel_Frequently,Yes,Workload has been too high lately and I feel stressed.
+152,24,Research & Development,Healthcare Representative,15677,No,3,1,Travel_Rarely,No,Compensation is acceptable for the role.
+153,28,Sales,Manager,13895,Yes,1,3,Travel_Frequently,Yes,Too much overtime is affecting my work life balance.
+154,52,Human Resources,Manager,8972,Yes,1,4,Non-Travel,Yes,Workload has been too high lately and I feel stressed.
+155,42,Sales,Sales Executive,13160,No,4,3,Non-Travel,No,The team environment is average overall.
+156,25,Research & Development,Manufacturing Director,13876,No,1,3,Travel_Rarely,No,Travel requirements are manageable.
+157,33,Research & Development,Manufacturing Director,19259,No,3,3,Non-Travel,No,The job is stable and expectations are clear.
+158,56,Research & Development,Laboratory Technician,12626,No,1,1,Travel_Rarely,No,I feel recognized for the work I do.
+159,50,Sales,Manager,14519,No,1,3,Travel_Frequently,No,I enjoy working with my team and feel supported.
+160,47,Sales,Manager,14904,Yes,1,2,Travel_Frequently,Yes,The team communication has been poor recently.
+161,26,Sales,Sales Executive,10733,No,3,4,Travel_Frequently,No,I am satisfied with my compensation and benefits.
+162,45,Human Resources,Manager,15190,No,1,2,Travel_Frequently,Yes,Frequent travel is becoming exhausting.
+163,37,Human Resources,Manager,6717,Yes,2,4,Travel_Frequently,Yes,I am unhappy with the salary compared to my responsibilities.
+164,50,Research & Development,Manufacturing Director,10031,No,4,2,Non-Travel,No,The work environment is positive and motivating.
+165,50,Research & Development,Laboratory Technician,5876,No,3,1,Travel_Frequently,No,I am learning steadily in my current position.
+166,45,Human Resources,Human Resources,19670,Yes,1,2,Non-Travel,Yes,The team communication has been poor recently.
+167,57,Sales,Sales Representative,15088,No,2,1,Non-Travel,Yes,The team communication has been poor recently.
+168,48,Human Resources,Manager,5416,Yes,3,1,Travel_Rarely,No,I am satisfied with my compensation and benefits.
+169,30,Human Resources,Human Resources,17176,Yes,1,2,Travel_Rarely,Yes,Frequent travel is becoming exhausting.
+170,44,Human Resources,Human Resources,12307,Yes,3,2,Travel_Frequently,Yes,There are limited growth opportunities in my current role.
+171,54,Human Resources,Human Resources,8525,Yes,2,3,Travel_Frequently,Yes,Workload has been too high lately and I feel stressed.
+172,58,Sales,Sales Executive,11672,Yes,4,1,Travel_Rarely,No,I see good career growth opportunities here.
+173,47,Research & Development,Laboratory Technician,12746,No,1,1,Non-Travel,No,My manager provides helpful guidance and feedback.
+174,42,Research & Development,Laboratory Technician,13463,No,4,2,Travel_Rarely,No,The work environment is positive and motivating.
+175,51,Research & Development,Laboratory Technician,7014,No,4,2,Non-Travel,No,I see good career growth opportunities here.
+176,37,Research & Development,Healthcare Representative,8233,No,3,2,Non-Travel,No,The culture here is collaborative and respectful.
+177,53,Research & Development,Manufacturing Director,3759,Yes,4,4,Non-Travel,Yes,Frequent travel is becoming exhausting.
+178,40,Sales,Sales Executive,19216,No,3,1,Non-Travel,No,I see good career growth opportunities here.
+179,47,Human Resources,Manager,14991,Yes,4,1,Travel_Frequently,Yes,Frequent travel is becoming exhausting.
+180,26,Human Resources,Manager,15659,No,3,1,Non-Travel,No,I have no major concerns at the moment.
+181,57,Research & Development,Manufacturing Director,14980,Yes,2,4,Travel_Frequently,Yes,Workload has been too high lately and I feel stressed.
+182,43,Sales,Manager,18523,No,2,2,Travel_Rarely,No,I feel recognized for the work I do.
+183,43,Human Resources,Manager,19623,No,3,4,Non-Travel,No,The work environment is positive and motivating.
+184,23,Research & Development,Manufacturing Director,18551,No,2,1,Travel_Frequently,Yes,I do not feel recognized for my efforts.
+185,37,Sales,Manager,4034,Yes,2,1,Travel_Rarely,Yes,Too much overtime is affecting my work life balance.
+186,48,Research & Development,Laboratory Technician,19443,No,1,2,Travel_Frequently,Yes,Frequent travel is becoming exhausting.
+187,55,Human Resources,Manager,15347,No,2,4,Travel_Frequently,Yes,Frequent travel is becoming exhausting.
+188,52,Human Resources,Manager,9300,Yes,3,3,Non-Travel,No,My workload is normal most weeks.
+189,53,Research & Development,Laboratory Technician,13388,No,3,3,Travel_Rarely,No,I feel recognized for the work I do.
+190,31,Research & Development,Manufacturing Director,12517,Yes,3,1,Travel_Rarely,No,Travel requirements are manageable.
+191,56,Sales,Sales Executive,11884,No,2,1,Travel_Frequently,Yes,Workload has been too high lately and I feel stressed.
+192,36,Human Resources,Human Resources,4720,Yes,4,3,Travel_Frequently,No,I am learning steadily in my current position.
+193,32,Sales,Manager,16333,No,4,2,Travel_Rarely,No,I enjoy working with my team and feel supported.
+194,58,Sales,Manager,10609,Yes,2,4,Non-Travel,No,I feel recognized for the work I do.
+195,40,Research & Development,Laboratory Technician,4227,Yes,3,1,Travel_Rarely,Yes,The team communication has been poor recently.
+196,51,Sales,Manager,11940,Yes,1,3,Non-Travel,No,I am learning steadily in my current position.
+197,43,Sales,Manager,12667,Yes,2,4,Travel_Rarely,No,The work environment is positive and motivating.
+198,52,Sales,Sales Executive,13603,Yes,1,3,Travel_Rarely,Yes,There are limited growth opportunities in my current role.
+199,58,Research & Development,Manufacturing Director,3374,No,3,2,Non-Travel,No,I am satisfied with my compensation and benefits.
+200,29,Research & Development,Manufacturing Director,12667,No,2,2,Non-Travel,No,I have a healthy work life balance.
+201,56,Research & Development,Healthcare Representative,10156,Yes,1,4,Travel_Frequently,Yes,I am unhappy with the salary compared to my responsibilities.
+202,54,Sales,Manager,9624,Yes,2,3,Travel_Frequently,Yes,My manager is not supportive when issues arise.
+203,27,Human Resources,Manager,19723,No,1,4,Non-Travel,No,The culture here is collaborative and respectful.
+204,57,Human Resources,Human Resources,18151,No,1,4,Travel_Rarely,No,The team environment is average overall.
+205,24,Human Resources,Human Resources,16883,No,1,1,Non-Travel,No,I see good career growth opportunities here.
+206,30,Research & Development,Laboratory Technician,16774,No,4,4,Travel_Rarely,No,I am satisfied with my compensation and benefits.
+207,29,Human Resources,Manager,8848,No,2,2,Non-Travel,No,Travel requirements are manageable.
+208,56,Human Resources,Manager,15428,Yes,2,4,Travel_Rarely,Yes,My manager is not supportive when issues arise.
+209,24,Human Resources,Human Resources,16737,Yes,2,2,Non-Travel,Yes,Workload has been too high lately and I feel stressed.
+210,37,Research & Development,Research Scientist,4449,No,4,2,Travel_Frequently,Yes,Workload has been too high lately and I feel stressed.
+211,40,Sales,Manager,10673,No,3,2,Travel_Rarely,No,The team environment is average overall.
+212,39,Research & Development,Manufacturing Director,4997,Yes,4,4,Non-Travel,No,I have no major concerns at the moment.
+213,48,Human Resources,Manager,16377,Yes,3,4,Non-Travel,No,Travel requirements are manageable.
+214,41,Sales,Sales Executive,7730,No,1,4,Travel_Rarely,No,I am satisfied with my compensation and benefits.
+215,38,Research & Development,Laboratory Technician,9662,No,1,4,Travel_Rarely,No,My manager provides helpful guidance and feedback.
+216,46,Sales,Sales Representative,4295,Yes,2,2,Travel_Rarely,Yes,Frequent travel is becoming exhausting.
+217,35,Research & Development,Research Scientist,9226,Yes,4,2,Travel_Frequently,Yes,My manager is not supportive when issues arise.
+218,57,Research & Development,Laboratory Technician,13538,No,4,4,Travel_Frequently,No,My workload is normal most weeks.
+219,54,Research & Development,Manufacturing Director,19294,No,1,4,Travel_Rarely,No,Compensation is acceptable for the role.
+220,24,Research & Development,Healthcare Representative,10250,Yes,1,3,Travel_Frequently,No,I am satisfied with my compensation and benefits.
+221,36,Sales,Sales Representative,15446,Yes,4,3,Travel_Rarely,No,Travel requirements are manageable.
+222,51,Human Resources,Manager,8512,No,2,2,Travel_Frequently,Yes,Too much overtime is affecting my work life balance.
+223,55,Human Resources,Human Resources,4108,Yes,1,1,Travel_Rarely,Yes,My manager is not supportive when issues arise.
+224,31,Sales,Manager,3299,Yes,4,3,Non-Travel,No,Travel requirements are manageable.
+225,23,Human Resources,Manager,3216,No,1,1,Travel_Frequently,No,I feel recognized for the work I do.
+226,28,Sales,Sales Executive,7879,Yes,2,3,Travel_Rarely,Yes,I do not feel recognized for my efforts.
+227,47,Sales,Sales Representative,18040,Yes,2,3,Travel_Frequently,Yes,Workload has been too high lately and I feel stressed.
+228,46,Sales,Sales Representative,15359,No,1,1,Travel_Frequently,Yes,The team communication has been poor recently.
+229,58,Research & Development,Manufacturing Director,6124,Yes,2,2,Travel_Frequently,No,The work environment is positive and motivating.
+230,56,Human Resources,Manager,4078,Yes,3,1,Non-Travel,Yes,I do not feel recognized for my efforts.
+231,32,Sales,Sales Representative,10879,No,3,4,Travel_Frequently,No,The work environment is positive and motivating.
+232,25,Human Resources,Manager,6200,No,2,1,Travel_Rarely,No,I have no major concerns at the moment.
+233,39,Research & Development,Research Scientist,17763,No,2,3,Travel_Frequently,No,I feel recognized for the work I do.
+234,40,Sales,Manager,11075,Yes,1,3,Non-Travel,No,I am learning steadily in my current position.
+235,42,Human Resources,Manager,14819,Yes,1,1,Travel_Rarely,Yes,There are limited growth opportunities in my current role.
+236,27,Sales,Sales Executive,9140,No,4,4,Non-Travel,No,I have a healthy work life balance.
+237,42,Human Resources,Human Resources,15623,Yes,3,4,Travel_Rarely,No,The team environment is average overall.
+238,46,Human Resources,Human Resources,8554,Yes,3,3,Travel_Rarely,No,The work environment is positive and motivating.
+239,39,Sales,Sales Representative,16798,No,4,1,Travel_Rarely,No,My manager provides helpful guidance and feedback.
+240,34,Human Resources,Manager,18003,Yes,2,3,Non-Travel,No,I feel recognized for the work I do.
+241,43,Research & Development,Healthcare Representative,17110,Yes,3,3,Travel_Frequently,No,I have a healthy work life balance.
+242,42,Sales,Sales Representative,12550,No,2,3,Travel_Rarely,No,I feel recognized for the work I do.
+243,58,Research & Development,Research Scientist,9547,Yes,1,4,Travel_Frequently,Yes,There are limited growth opportunities in my current role.
+244,48,Human Resources,Human Resources,19361,Yes,3,2,Travel_Rarely,No,I have no major concerns at the moment.
+245,52,Sales,Sales Representative,16133,No,1,3,Travel_Frequently,No,The work environment is positive and motivating.
+246,44,Sales,Sales Executive,8450,Yes,4,3,Travel_Rarely,No,The work environment is positive and motivating.
+247,54,Research & Development,Laboratory Technician,19999,Yes,4,3,Travel_Rarely,No,I am satisfied with my compensation and benefits.
+248,52,Research & Development,Research Scientist,6425,No,4,1,Non-Travel,No,I am learning steadily in my current position.
+249,43,Research & Development,Manufacturing Director,17920,Yes,4,3,Travel_Rarely,No,The culture here is collaborative and respectful.
+250,41,Research & Development,Research Scientist,4464,Yes,1,3,Travel_Frequently,Yes,Too much overtime is affecting my work life balance.
+251,55,Human Resources,Human Resources,8716,Yes,3,4,Travel_Rarely,No,I feel recognized for the work I do.
+252,33,Human Resources,Human Resources,17160,No,1,2,Travel_Rarely,No,My manager provides helpful guidance and feedback.
+253,26,Sales,Sales Representative,6334,Yes,3,3,Non-Travel,No,I see good career growth opportunities here.
+254,55,Human Resources,Manager,13269,No,4,1,Travel_Rarely,No,The culture here is collaborative and respectful.
+255,41,Human Resources,Human Resources,5777,Yes,3,1,Non-Travel,Yes,Too much overtime is affecting my work life balance.
+256,54,Research & Development,Laboratory Technician,15729,No,2,4,Travel_Rarely,No,I am satisfied with my compensation and benefits.
+257,53,Human Resources,Human Resources,12464,Yes,2,3,Travel_Rarely,No,My daily tasks are manageable and routine.
+258,34,Research & Development,Laboratory Technician,15581,No,4,4,Travel_Rarely,No,Travel requirements are manageable.
+259,27,Research & Development,Laboratory Technician,4011,Yes,3,1,Travel_Rarely,Yes,There are limited growth opportunities in my current role.
+260,58,Sales,Sales Representative,19230,Yes,1,3,Travel_Frequently,No,My daily tasks are manageable and routine.
+261,56,Human Resources,Manager,10161,No,1,2,Travel_Rarely,No,I see good career growth opportunities here.
+262,50,Research & Development,Research Scientist,6846,Yes,2,3,Travel_Frequently,Yes,I do not feel recognized for my efforts.
+263,30,Sales,Manager,9770,Yes,1,3,Travel_Frequently,Yes,Too much overtime is affecting my work life balance.
+264,40,Research & Development,Manufacturing Director,11760,Yes,2,4,Non-Travel,No,I am learning steadily in my current position.
+265,37,Human Resources,Human Resources,7792,No,2,4,Travel_Rarely,No,I see good career growth opportunities here.
+266,46,Human Resources,Manager,17810,Yes,1,4,Travel_Frequently,No,Travel requirements are manageable.
+267,22,Research & Development,Manufacturing Director,6052,No,3,1,Travel_Frequently,No,The team environment is average overall.
+268,42,Research & Development,Manufacturing Director,12292,No,2,4,Travel_Rarely,No,My daily tasks are manageable and routine.
+269,51,Sales,Sales Executive,3533,Yes,2,4,Travel_Rarely,Yes,I do not feel recognized for my efforts.
+270,30,Sales,Manager,12891,Yes,3,1,Travel_Frequently,Yes,I am unhappy with the salary compared to my responsibilities.
+271,25,Research & Development,Laboratory Technician,15987,No,2,4,Travel_Frequently,Yes,I am unhappy with the salary compared to my responsibilities.
+272,52,Sales,Sales Executive,5553,Yes,2,4,Non-Travel,Yes,Frequent travel is becoming exhausting.
+273,30,Sales,Sales Representative,18653,Yes,2,4,Non-Travel,No,I have a healthy work life balance.
+274,30,Research & Development,Manufacturing Director,15541,Yes,2,1,Travel_Frequently,Yes,Too much overtime is affecting my work life balance.
+275,35,Research & Development,Manufacturing Director,7960,No,4,2,Non-Travel,No,I am learning steadily in my current position.
+276,46,Sales,Manager,14519,No,3,2,Non-Travel,No,The work environment is positive and motivating.
+277,40,Sales,Manager,3878,No,2,2,Travel_Frequently,Yes,Workload has been too high lately and I feel stressed.
+278,46,Sales,Sales Representative,6694,Yes,4,1,Travel_Frequently,Yes,Frequent travel is becoming exhausting.
+279,46,Research & Development,Laboratory Technician,16790,No,2,4,Non-Travel,No,The work environment is positive and motivating.
+280,35,Sales,Sales Representative,4305,Yes,4,3,Travel_Frequently,No,I have no major concerns at the moment.
+281,27,Human Resources,Manager,8003,No,1,3,Non-Travel,No,My manager provides helpful guidance and feedback.
+282,42,Sales,Manager,15803,Yes,3,4,Travel_Frequently,No,My manager provides helpful guidance and feedback.
+283,29,Sales,Sales Representative,17856,Yes,3,2,Non-Travel,Yes,Too much overtime is affecting my work life balance.
+284,32,Human Resources,Human Resources,19266,No,3,2,Travel_Rarely,No,I see good career growth opportunities here.
+285,23,Human Resources,Human Resources,13977,No,3,1,Travel_Rarely,No,The job is stable and expectations are clear.
+286,54,Research & Development,Healthcare Representative,14800,Yes,4,2,Travel_Rarely,Yes,I am unhappy with the salary compared to my responsibilities.
+287,36,Human Resources,Human Resources,19673,Yes,1,1,Non-Travel,Yes,Frequent travel is becoming exhausting.
+288,33,Research & Development,Laboratory Technician,4158,No,2,3,Non-Travel,No,My workload is normal most weeks.
+289,45,Sales,Manager,6912,Yes,2,2,Travel_Frequently,No,The culture here is collaborative and respectful.
+290,42,Research & Development,Manufacturing Director,5830,No,1,3,Non-Travel,No,I see good career growth opportunities here.
+291,51,Human Resources,Human Resources,15067,No,2,2,Non-Travel,Yes,I do not feel recognized for my efforts.
+292,56,Sales,Sales Executive,14351,Yes,3,1,Travel_Frequently,Yes,There are limited growth opportunities in my current role.
+293,55,Sales,Sales Executive,10804,No,4,1,Non-Travel,No,The job is stable and expectations are clear.
+294,55,Sales,Sales Executive,16535,No,4,1,Travel_Frequently,Yes,Too much overtime is affecting my work life balance.
+295,26,Human Resources,Manager,5040,No,2,2,Travel_Rarely,Yes,Frequent travel is becoming exhausting.
+296,42,Research & Development,Manufacturing Director,17835,No,2,1,Non-Travel,Yes,I am unhappy with the salary compared to my responsibilities.
+297,32,Sales,Sales Executive,17731,No,3,4,Non-Travel,No,My manager provides helpful guidance and feedback.
+298,51,Research & Development,Manufacturing Director,11683,Yes,1,2,Travel_Frequently,Yes,Workload has been too high lately and I feel stressed.
+299,31,Sales,Sales Representative,5988,Yes,3,4,Travel_Frequently,Yes,There are limited growth opportunities in my current role.
+300,23,Research & Development,Laboratory Technician,16251,No,2,1,Travel_Rarely,Yes,Too much overtime is affecting my work life balance.
